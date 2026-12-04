@@ -8,6 +8,10 @@
 Changes
 =======
 
+Version v6.2.1 (released 2026-12-04)
+
+- fix(relations): don't skip validation if one item is not a relation
+
 Version v6.2.0 (released 2026-11-27)
 
 - feat(dictutils): add default parameter to dict_lookup
